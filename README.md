@@ -1,6 +1,10 @@
 # Flutter and Dart Fundamentals: Build Cross-Platform Mobile Apps, Step by Step
 
-Companion code repository for the book, published by Apress.
+Companion code repository for the book by Shereef Abu Al-Maati, published by Apress (2026).
+
+- Print ISBN: 979-8-8688-3067-9 (9798868830679)
+- eBook ISBN: 979-8-8688-3068-6 (9798868830686)
+- Book page: https://link.springer.com/book/10.1007/979-8-8688-3068-6
 
 ## Repository Structure
 
